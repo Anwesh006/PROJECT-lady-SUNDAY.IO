@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lady Sunday — Personal AI Assistant</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="orb-wrap" id="orbWrap">
+          <div class="orb"></div>
+        </div>
+        <div>
+          <h1>LADY SUNDAY</h1>
+          <p class="subtitle" id="statusText">Standby · Say "Hey Sunday"</p>
+        </div>
+      </div>
+
+      <div class="controls-card">
+        <button id="micBtn" class="btn primary">Start Voice ("Hey Sunday")</button>
+        <label class="toggle-row">
+          <input type="checkbox" id="browserVoiceToggle" checked />
+          <span>Browser Female Voice</span>
+        </label>
+        <label class="toggle-row">
+          <input type="checkbox" id="serverVoiceToggle" />
+          <span>Windows System Voice</span>
+        </label>
+      </div>
+
+      <div class="quick-actions">
+        <h2>Quick Actions</h2>
+        <div class="chips">
+          <button class="chip" data-cmd="hey sunday">Hey Sunday</button>
+          <button class="chip" data-cmd="open youtube">Open YouTube</button>
+          <button class="chip" data-cmd="open github">Open GitHub</button>
+          <button class="chip" data-cmd="open notepad">Notepad</button>
+          <button class="chip" data-cmd="time">Time</button>
+          <button class="chip" data-cmd="help">Help</button>
+        </div>
+      </div>
+
+      <div class="tasks-panel">
+        <h2>Tasks for Sensei</h2>
+        <ul id="taskList" class="task-list"></ul>
+      </div>
+    </aside>
+
+    <main class="chat-area">
+      <header class="chat-header">
+        <div>
+          <span class="badge">Female AI · Online</span>
+          <span class="hint">Wake word: <strong>"Hey Sunday"</strong> → <em>"Wassap sensei"</em></span>
+        </div>
+      </header>
+
+      <section id="chatLog" class="chat-log"></section>
+
+      <form id="cmdForm" class="input-bar">
+        <input
+          id="cmdInput"
+          type="text"
+          placeholder="Say 'Hey Sunday', paste any link, or give a task..."
+          autocomplete="off"
+          required
+        />
+        <button type="submit" class="btn send">Send</button>
+      </form>
+    </main>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
